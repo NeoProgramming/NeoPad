@@ -425,6 +425,8 @@ bool SlnPanel::eventFilter(QObject * o, QEvent * e)
 			case Qt::Key_Return:
 				if (modifiers == Qt::NoModifier)
 					onAddSiblingDoc();
+                else if(modifiers == Qt::ShiftModifier)
+                    onAddChildDoc();
 				break;
 			default:
 				break;
